@@ -1,0 +1,1 @@
+All calculations for the vacancy systems share the same input files; only the POSCAR is different for each.
